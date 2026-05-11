@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burak Duru | Özel Koleksiyon</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- İkonlar için FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Giriş Animasyonu Ekranı -->
+    <div id="intro-overlay">
+        <h1 class="intro-text">BURAK DURU</h1>
+    </div>
+<!-- Navigasyon Güncellendi -->
+<header class="header">
+    <div class="logo">BURAK DURU</div>
+    <nav class="nav-links">
+        <a href="#products" class="hover-link">Ürünler</a>
+        <div class="dropdown">
+            <button class="dropbtn">İletişim</button>
+            <div class="dropdown-content">
+                <a href="https://wa.me/905365049655" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://www.instagram.com/brkcndru61?igsh=MTNobHpuM2ZkbmpveQ==" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="content">
+    <h2 id="products" class="section-title">Koleksiyon</h2>
+    <div id="product-list" class="product-grid"></div>
+</main>
+<div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="Ürün Detayı">
+                <div class="modal-info">
+                    <h3 id="modalName">Ürün Adı</h3>
+                    <p id="modalDesc">Ürün Açıklaması</p>
+                    <span id="modalPrice" class="price">500 TL</span>
+                    <a id="modalWhatsApp" href="" class="buy-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Hemen Sipariş Ver
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+<footer id="contact">
+        <p>Developer: <strong>Ayliz Azaklı</strong></p>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/ayliz-azaklı-74579b318/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/merveayliz" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
