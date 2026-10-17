@@ -1,4 +1,3 @@
-// script.js
 const products = [
     { id: 1, name: "Klasik Siyah Soket", desc: "12'li Ekonomik Paket Kadın ", price: "500 TL", img: "img/1.jpeg" },
     { id: 2, name: "Siyah Bilek Model (kadın)", desc: "Pamuklu yumuşak doku 12'li Ekonomik Paket", price: "500 TL", img: "img/2.jpeg" },
